@@ -16,7 +16,7 @@ const Header = async ({ isAdminPage = false }) => {
             <nav className="mx-auto px-4 py-4 flex items-center justify-between">
                 <Link href={isAdminPage ? "/admin" : "/"} className="flex">
                     <Image
-                        src={"/logo.png"}
+                        src={"/logo1.png"}
                         alt="CarVerse Logo"
                         width={200}
                         height={60}
